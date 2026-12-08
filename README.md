@@ -2,7 +2,7 @@
 <h3 align="center">A passionate ITS student at Marist University</h3>
 <br>
 
-- 🔭 I’m currently working on **Building a quizzing website**
+- 🔭 I’m currently working on **Building a Sports Calendar Creation applicatoin**
 
 - 🌱 I’m currently learning about **html, javascript, node.js, and json files.**
 
