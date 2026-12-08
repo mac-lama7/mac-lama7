@@ -2,11 +2,13 @@
 <h3 align="center">A passionate ITS student at Marist University</h3>
 <br>
 
-- 🔭 I’m currently working on **Building a Sports Calendar Creation applicatoin**
+- 🔭 I’m currently working on **Building a Sports Calendar Creation application**
 
-- 🌱 I’m currently learning about **html, javascript, node.js, and json files.**
+- 🌱 I’m currently learning about **Systems Administration and Mobile Security**
 
-- ⚡ I recently built a sudoku game to start out my programming journey, check it out [here](link)!
+- ⚡New Projects COMING SOON
+
+<!-- I recently built a sudoku game to start out my programming journey, check it out [here](link)! --> 
 
 - 📫 Questions? Email me at **maclean.lama@gmail.com**
 
